@@ -1,0 +1,29 @@
+{
+  "name": "amex-qbo-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to validate American Express QuickBooks .qbo files for INTU.BID 3101, CREDITCARDMSGSRSV1/CCSTMTRS structure, inverted credit card charge signs, OL-222 issues, and duplicate FITIDs.",
+  "bin": {
+    "amex-qbo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "amex",
+    "american-express",
+    "quickbooks",
+    "qbo",
+    "credit-card",
+    "accounting",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/amex-statement-to-qbo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/amex-qbo-audit.git"
+  }
+}
